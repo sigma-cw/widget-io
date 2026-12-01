@@ -8,5 +8,5 @@ Supported in the following browsers:
 - Firefox (Zen, any firefox based browser)
 
 # Installation
-Download from [Chrome Web Store](https://chrome.google.com/webstore/detail/widgetio/fcgbjpajcfjnjgfdeookpnoefgcliljj?hl=en&authuser=3) or [Firefox Add-ons (soon)](#)
+Download from [Chrome Web Store](https://chrome.google.com/webstore/detail/widgetio/fcgbjpajcfjnjgfdeookpnoefgcliljj) or [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/widget-io/)
 
